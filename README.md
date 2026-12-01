@@ -90,6 +90,11 @@ Tablas principales:
 
 La cadena de conexión predeterminada es `Data Source=prestamos.db`.
 
+El repositorio tiene una base de datos con datos ficticios, prestamos.db. El programa crear una por defecto en la carpeta
+bin que se crear al ejecutar la aplicación, más específicamente en la ruta ".\bin\Debug\net8.0-windows", por lo que se debe
+sustituir esa base de datos crear (cuando la aplicacióne está cerrada) por la de pruebas para poder trabajar con los datos
+de prueba o reiniciar.
+
 ## Arquitectura
 
 El proyecto está organizado por responsabilidades:
